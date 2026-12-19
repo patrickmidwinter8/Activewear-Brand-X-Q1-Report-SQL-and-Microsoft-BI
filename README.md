@@ -395,32 +395,26 @@ These considerations are important when interpreting the dashboard and drawing c
 
 ## Project Structure
 
-The GitHub repository is organised to make the project files accessible and easy to navigate.
+The repository contains the SQLite database, SQL script, original database project file, CSV datasets and completed Power BI dashboard.
 
 ```text
 Activewear-Brand-X/
 │
 ├── README.md
 │
-├── Database/
-│   ├── Activewear_Brand_X.db
-│   ├── Activewear_Brand_X.sql
-│   └── Activewear_Brand_X.sqbpro
+├── Activewear Company X.sqbpro
+├── Activewear Company X.db.sql
+├── Activewear Company X.db
+├── Activewear Company X.pbix
 │
-├── Data/
-│   ├── Business_Expenses.csv
-│   ├── Campaign_Data.csv
-│   ├── Customer_Data.csv
-│   ├── Product_Data.csv
-│   ├── Returns_Data.csv
-│   ├── Sales_Data.csv
-│   └── Website_Analytics.csv
-│
-└── PowerBI/
-    └── Activewear_Brand_X_Dashboard.pbix
+├── Business_Expenses.csv
+├── Campaign_Data.csv
+├── Customer_Data.csv
+├── Product_Data.csv
+├── Returns_Data.csv
+├── Sales_Data.csv
+└── Website_Analytics.csv
 ```
-
----
 
 ## Skills Demonstrated
 
