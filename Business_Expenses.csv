@@ -1,0 +1,16 @@
+Expense_ID,Expense_Date,Expense_Category,Marketing_Channel,Amount,Description
+1,2026-01-01,Marketing,TikTok,184.73,January TikTok advertising
+2,2026-01-01,Marketing,Email,156.82,January email marketing
+3,2026-01-01,Marketing,Instagram,112.64,January Instagram advertising
+4,2026-01-01,Marketing,Direct Website,83.47,January website promotion
+5,2026-02-01,Marketing,TikTok,213.68,February TikTok advertising
+6,2026-02-01,Marketing,Email,238.47,February email marketing
+7,2026-02-01,Marketing,Instagram,147.83,February Instagram advertising
+8,2026-02-01,Marketing,Direct Website,96.82,February website promotion
+9,2026-03-01,Marketing,TikTok,247.92,March TikTok advertising
+10,2026-03-01,Marketing,Email,319.86,March email marketing
+11,2026-03-01,Marketing,Instagram,176.29,March Instagram advertising
+12,2026-03-01,Marketing,Direct Website,128.63,March website promotion
+13,2026-01-01,Other Operating Costs,Not Applicable,0.0,No additional operating costs recorded
+14,2026-02-01,Other Operating Costs,Not Applicable,319.22,"Packaging, delivery, software and administration"
+15,2026-03-01,Other Operating Costs,Not Applicable,1113.72,"Packaging, delivery, software and administration"

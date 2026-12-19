@@ -1,0 +1,13 @@
+Product_ID,Product_Name,Category,Material,Sustainability_Feature,Unit_Price,Product_Cost,Profit_Per_Unit,Stock_Quantity,Recycled_Material_Percentage,Material_Certification,Supplier_Country
+1,Recycled Flex Leggings,Leggings,Recycled Polyester,Made from recycled plastic,24.5,10.35,14.15,83,78,GRS,Portugal
+2,Organic Cotton Sports Bra,Sports Bras,Organic Cotton,Organic certified fabric,32.75,14.6,18.15,61,0,Organic cotton supplier certification,Turkey
+3,Eco Sculpt Gym Top,Tops,Recycled Nylon,Reduced-impact manufacturing,28.4,11.85,16.55,74,65,OEKO-TEX,Portugal
+4,Everyday Training Shorts,Shorts,Recycled Polyester,Recycled fabric content,19.6,8.25,11.35,96,72,GRS,Portugal
+5,Sustainable Zip Jacket,Outerwear,Recycled Polyester,Recycled materials,36.9,16.45,20.45,48,80,GRS,Portugal
+6,Performance Gym Leggings,Leggings,Recycled Nylon,Lower-impact production,42.5,19.8,22.7,39,68,OEKO-TEX,Portugal
+7,Bamboo Training Vest,Tops,Bamboo Blend,Renewable fibre blend,26.8,10.75,16.05,68,0,Bamboo fibre supplier declaration,Turkey
+8,Premium Eco Hoodie,Outerwear,Organic Cotton,Responsibly sourced cotton,48.3,22.4,25.9,34,0,Organic cotton supplier certification,Turkey
+9,Recycled Running Top,Tops,Recycled Polyester,Recycled plastic fibres,22.9,9.15,13.75,87,85,GRS,Portugal
+10,Seamless Training Set,Sets,Recycled Nylon,Reduced textile waste,34.6,15.3,19.3,52,74,GRS,Portugal
+11,Eco Grip Training Socks,Accessories,Recycled Cotton,Made using recycled cotton fibres,12.8,4.65,8.15,124,60,GRS,United Kingdom
+12,Recycled Everyday Gym Bag,Accessories,Recycled Polyester,Made using recycled plastic fibres,21.9,8.75,13.15,91,92,GRS,Portugal

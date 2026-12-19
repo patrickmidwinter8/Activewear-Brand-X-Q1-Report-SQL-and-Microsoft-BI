@@ -1,0 +1,279 @@
+Order_ID,Order_Date,Customer_ID,Product_ID,Quantity,Unit_Price,Gross_Sales,Discount_Code,Discount_Percentage,Discount_Amount,Net_Sales,Unit_Cost,Total_Cost,Gross_Profit,Purchase_Source,Campaign_ID,Order_Status,Payment_Method,Location
+1,2026-01-04,1,11,2,12.8,25.6,JAN10,10.0,2.56,23.04,4.65,9.3,13.74,Email,1,Completed,Debit Card,Manchester
+2,2026-01-07,2,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,TikTok,,Completed,Credit Card,Birmingham
+3,2026-01-10,3,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,Instagram,,Completed,Apple Pay,Leeds
+4,2026-01-13,4,8,3,48.3,144.9,JAN10,10.0,14.49,130.41,22.4,67.2,63.21,Email,1,Completed,PayPal,Bristol
+5,2026-01-16,5,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,TikTok,,Completed,Debit Card,Liverpool
+6,2026-01-19,6,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,Instagram,,Completed,Credit Card,Nottingham
+7,2026-01-22,7,5,2,36.9,73.8,JAN10,10.0,7.38,66.42,16.45,32.9,33.52,Email,1,Completed,Apple Pay,Glasgow
+8,2026-01-25,8,12,3,21.9,65.7,JAN10,10.0,6.57,59.13,8.75,26.25,32.88,Email,1,Completed,PayPal,London
+9,2026-01-03,9,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,TikTok,,Completed,Debit Card,Manchester
+10,2026-01-06,10,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,Direct Website,,Completed,Credit Card,Birmingham
+11,2026-01-09,11,9,2,22.9,45.8,JAN10,10.0,4.58,41.22,9.15,18.3,22.92,Email,1,Completed,Apple Pay,Leeds
+12,2026-01-12,12,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,TikTok,,Completed,PayPal,Bristol
+13,2026-01-15,13,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,Instagram,,Completed,Debit Card,Liverpool
+14,2026-01-18,14,6,3,42.5,127.5,JAN10,10.0,12.75,114.75,19.8,59.4,55.35,Email,1,Completed,Credit Card,Nottingham
+15,2026-01-21,15,1,2,24.5,49.0,JAN10,10.0,4.9,44.1,10.35,20.7,23.4,Email,1,Completed,Apple Pay,Glasgow
+16,2026-01-24,16,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,TikTok,,Completed,PayPal,London
+17,2026-01-02,17,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,Direct Website,,Completed,Debit Card,Manchester
+18,2026-01-05,18,10,3,34.6,103.8,JAN10,10.0,10.38,93.42,15.3,45.9,47.52,Email,1,Completed,Credit Card,Birmingham
+19,2026-01-08,19,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,TikTok,,Completed,Apple Pay,Leeds
+20,2026-01-11,20,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,Instagram,,Completed,PayPal,Bristol
+21,2026-01-14,21,7,2,26.8,53.6,JAN10,10.0,5.36,48.24,10.75,21.5,26.74,Email,1,Completed,Debit Card,Liverpool
+22,2026-01-17,22,2,3,32.75,98.25,JAN10,10.0,9.82,88.42,14.6,43.8,44.63,Email,1,Completed,Credit Card,Nottingham
+23,2026-01-20,23,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,TikTok,,Completed,Apple Pay,Glasgow
+24,2026-01-23,24,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,Direct Website,,Completed,PayPal,London
+25,2026-01-01,25,11,2,12.8,25.6,JAN10,10.0,2.56,23.04,4.65,9.3,13.74,Email,1,Completed,Debit Card,Manchester
+26,2026-01-04,26,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,TikTok,,Completed,Credit Card,Birmingham
+27,2026-01-07,27,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,Instagram,,Completed,Apple Pay,Leeds
+28,2026-01-10,28,8,3,48.3,144.9,JAN10,10.0,14.49,130.41,22.4,67.2,63.21,Email,1,Completed,PayPal,Bristol
+29,2026-01-13,29,3,2,28.4,56.8,JAN10,10.0,5.68,51.12,11.85,23.7,27.42,Email,1,Completed,Debit Card,Liverpool
+30,2026-01-16,30,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,TikTok,,Completed,Credit Card,Nottingham
+31,2026-01-19,31,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,Direct Website,,Completed,Apple Pay,Glasgow
+32,2026-01-22,32,12,3,21.9,65.7,JAN10,10.0,6.57,59.13,8.75,26.25,32.88,Email,1,Completed,PayPal,London
+33,2026-01-25,33,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,TikTok,,Completed,Debit Card,Manchester
+34,2026-01-03,34,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,Instagram,,Completed,Credit Card,Birmingham
+35,2026-01-06,35,9,2,22.9,45.8,JAN10,10.0,4.58,41.22,9.15,18.3,22.92,Email,1,Completed,Apple Pay,Leeds
+36,2026-01-09,36,4,3,19.6,58.8,JAN10,10.0,5.88,52.92,8.25,24.75,28.17,Email,1,Completed,PayPal,Bristol
+37,2026-01-12,37,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,TikTok,,Completed,Debit Card,Liverpool
+38,2026-01-15,38,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,Direct Website,,Completed,Credit Card,Nottingham
+39,2026-01-18,39,1,2,24.5,49.0,JAN10,10.0,4.9,44.1,10.35,20.7,23.4,Email,1,Completed,Apple Pay,Glasgow
+40,2026-01-21,40,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,TikTok,,Completed,PayPal,London
+41,2026-01-24,41,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,Instagram,,Completed,Debit Card,Manchester
+42,2026-01-02,42,10,3,34.6,103.8,JAN10,10.0,10.38,93.42,15.3,45.9,47.52,Email,1,Completed,Credit Card,Birmingham
+43,2026-01-05,43,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,TikTok,,Completed,Apple Pay,Leeds
+44,2026-01-08,44,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,Instagram,,Completed,PayPal,Bristol
+45,2026-01-11,45,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,Direct Website,,Completed,Debit Card,Liverpool
+46,2026-01-14,46,2,3,32.75,98.25,JAN10,10.0,9.82,88.42,14.6,43.8,44.63,Email,1,Completed,Credit Card,Nottingham
+47,2026-01-17,47,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,TikTok,,Completed,Apple Pay,Glasgow
+48,2026-01-20,7,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,Instagram,,Completed,PayPal,Glasgow
+49,2026-01-23,14,11,2,12.8,25.6,JAN10,10.0,2.56,23.04,4.65,9.3,13.74,Email,1,Completed,Debit Card,Nottingham
+50,2026-01-01,21,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,TikTok,,Completed,Credit Card,Liverpool
+51,2026-01-04,28,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,Instagram,,Completed,Apple Pay,Bristol
+52,2026-01-07,35,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,Direct Website,,Completed,PayPal,Leeds
+53,2026-01-10,42,3,2,28.4,56.8,JAN10,10.0,5.68,51.12,11.85,23.7,27.42,Email,1,Completed,Debit Card,Birmingham
+54,2026-01-13,2,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,TikTok,,Completed,Credit Card,Birmingham
+55,2026-01-16,9,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,Instagram,,Completed,Apple Pay,Manchester
+56,2026-01-19,16,12,3,21.9,65.7,JAN10,10.0,6.57,59.13,8.75,26.25,32.88,Email,1,Completed,PayPal,London
+57,2026-01-22,23,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,TikTok,,Completed,Debit Card,Glasgow
+58,2026-01-25,30,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,Instagram,,Completed,Credit Card,Nottingham
+59,2026-01-03,37,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,Direct Website,,Completed,Apple Pay,Liverpool
+60,2026-02-04,22,2,2,32.75,65.5,FEB15,15.0,9.82,55.67,14.6,29.2,26.47,Email,2,Completed,Debit Card,Nottingham
+61,2026-02-07,23,9,3,22.9,68.7,FEB15,15.0,10.3,58.39,9.15,27.45,30.94,Email,2,Completed,Credit Card,Glasgow
+62,2026-02-10,24,4,2,19.6,39.2,,0.0,0.0,39.2,8.25,16.5,22.7,TikTok,,Completed,Apple Pay,London
+63,2026-02-13,25,11,3,12.8,38.4,,0.0,0.0,38.4,4.65,13.95,24.45,Instagram,,Completed,PayPal,Manchester
+64,2026-02-16,26,6,2,42.5,85.0,,0.0,0.0,85.0,19.8,39.6,45.4,Direct Website,,Completed,Debit Card,Birmingham
+65,2026-02-19,27,1,3,24.5,73.5,FEB15,15.0,11.03,62.48,10.35,31.05,31.43,Email,2,Completed,Credit Card,Leeds
+66,2026-02-22,28,8,2,48.3,96.6,FEB15,15.0,14.49,82.11,22.4,44.8,37.31,Email,2,Completed,Apple Pay,Bristol
+67,2026-02-25,29,3,3,28.4,85.2,,0.0,0.0,85.2,11.85,35.55,49.65,TikTok,,Completed,PayPal,Liverpool
+68,2026-02-03,30,10,2,34.6,69.2,,0.0,0.0,69.2,15.3,30.6,38.6,Instagram,,Completed,Debit Card,Nottingham
+69,2026-02-06,31,5,3,36.9,110.7,,0.0,0.0,110.7,16.45,49.35,61.35,Instagram,,Completed,Credit Card,Glasgow
+70,2026-02-09,32,12,2,21.9,43.8,FEB15,15.0,6.57,37.23,8.75,17.5,19.73,Email,2,Completed,Apple Pay,London
+71,2026-02-12,33,7,3,26.8,80.4,FEB15,15.0,12.06,68.34,10.75,32.25,36.09,Email,2,Completed,PayPal,Manchester
+72,2026-02-15,34,2,2,32.75,65.5,,0.0,0.0,65.5,14.6,29.2,36.3,TikTok,,Completed,Debit Card,Birmingham
+73,2026-02-18,35,9,3,22.9,68.7,,0.0,0.0,68.7,9.15,27.45,41.25,TikTok,,Completed,Credit Card,Leeds
+74,2026-02-21,36,4,2,19.6,39.2,,0.0,0.0,39.2,8.25,16.5,22.7,Instagram,,Completed,Apple Pay,Bristol
+75,2026-02-24,37,11,3,12.8,38.4,,0.0,0.0,38.4,4.65,13.95,24.45,Direct Website,,Completed,PayPal,Liverpool
+76,2026-02-02,38,6,2,42.5,85.0,FEB15,15.0,12.75,72.25,19.8,39.6,32.65,Email,2,Completed,Debit Card,Nottingham
+77,2026-02-05,39,1,3,24.5,73.5,FEB15,15.0,11.03,62.48,10.35,31.05,31.43,Email,2,Completed,Credit Card,Glasgow
+78,2026-02-08,40,8,2,48.3,96.6,,0.0,0.0,96.6,22.4,44.8,51.8,TikTok,,Completed,Apple Pay,London
+79,2026-02-11,41,3,3,28.4,85.2,,0.0,0.0,85.2,11.85,35.55,49.65,Instagram,,Completed,PayPal,Manchester
+80,2026-02-14,42,10,2,34.6,69.2,,0.0,0.0,69.2,15.3,30.6,38.6,Direct Website,,Completed,Debit Card,Birmingham
+81,2026-02-17,43,5,3,36.9,110.7,FEB15,15.0,16.6,94.09,16.45,49.35,44.74,Email,2,Completed,Credit Card,Leeds
+82,2026-02-20,44,12,2,21.9,43.8,FEB15,15.0,6.57,37.23,8.75,17.5,19.73,Email,2,Completed,Apple Pay,Bristol
+83,2026-02-23,45,7,3,26.8,80.4,,0.0,0.0,80.4,10.75,32.25,48.15,TikTok,,Completed,PayPal,Liverpool
+84,2026-02-01,46,2,2,32.75,65.5,,0.0,0.0,65.5,14.6,29.2,36.3,Instagram,,Completed,Debit Card,Nottingham
+85,2026-02-04,47,9,3,22.9,68.7,,0.0,0.0,68.7,9.15,27.45,41.25,Instagram,,Completed,Credit Card,Glasgow
+86,2026-02-07,48,4,2,19.6,39.2,FEB15,15.0,5.88,33.32,8.25,16.5,16.82,Email,2,Completed,Apple Pay,London
+87,2026-02-10,49,11,3,12.8,38.4,FEB15,15.0,5.76,32.64,4.65,13.95,18.69,Email,2,Completed,PayPal,Manchester
+88,2026-02-13,50,6,2,42.5,85.0,,0.0,0.0,85.0,19.8,39.6,45.4,TikTok,,Completed,Debit Card,Birmingham
+89,2026-02-16,51,1,3,24.5,73.5,,0.0,0.0,73.5,10.35,31.05,42.45,TikTok,,Completed,Credit Card,Leeds
+90,2026-02-19,52,8,2,48.3,96.6,,0.0,0.0,96.6,22.4,44.8,51.8,Instagram,,Completed,Apple Pay,Bristol
+91,2026-02-22,53,3,3,28.4,85.2,,0.0,0.0,85.2,11.85,35.55,49.65,Direct Website,,Completed,PayPal,Liverpool
+92,2026-02-25,54,10,2,34.6,69.2,FEB15,15.0,10.38,58.82,15.3,30.6,28.22,Email,2,Completed,Debit Card,Nottingham
+93,2026-02-03,55,5,3,36.9,110.7,FEB15,15.0,16.6,94.09,16.45,49.35,44.74,Email,2,Completed,Credit Card,Glasgow
+94,2026-02-06,56,12,2,21.9,43.8,,0.0,0.0,43.8,8.75,17.5,26.3,TikTok,,Completed,Apple Pay,London
+95,2026-02-09,57,7,3,26.8,80.4,,0.0,0.0,80.4,10.75,32.25,48.15,Instagram,,Completed,PayPal,Manchester
+96,2026-02-12,58,2,2,32.75,65.5,,0.0,0.0,65.5,14.6,29.2,36.3,Direct Website,,Completed,Debit Card,Birmingham
+97,2026-02-15,59,9,3,22.9,68.7,FEB15,15.0,10.3,58.39,9.15,27.45,30.94,Email,2,Completed,Credit Card,Leeds
+98,2026-02-18,60,4,2,19.6,39.2,FEB15,15.0,5.88,33.32,8.25,16.5,16.82,Email,2,Completed,Apple Pay,Bristol
+99,2026-02-21,61,11,3,12.8,38.4,,0.0,0.0,38.4,4.65,13.95,24.45,TikTok,,Completed,PayPal,Liverpool
+100,2026-02-24,62,6,2,42.5,85.0,,0.0,0.0,85.0,19.8,39.6,45.4,TikTok,,Completed,Debit Card,Nottingham
+101,2026-02-02,63,1,3,24.5,73.5,,0.0,0.0,73.5,10.35,31.05,42.45,Instagram,,Completed,Credit Card,Glasgow
+102,2026-02-05,64,8,2,48.3,96.6,FEB15,15.0,14.49,82.11,22.4,44.8,37.31,Email,2,Completed,Apple Pay,London
+103,2026-02-08,65,3,3,28.4,85.2,FEB15,15.0,12.78,72.42,11.85,35.55,36.87,Email,2,Completed,PayPal,Manchester
+104,2026-02-11,66,10,2,34.6,69.2,,0.0,0.0,69.2,15.3,30.6,38.6,TikTok,,Completed,Debit Card,Birmingham
+105,2026-02-14,67,5,3,36.9,110.7,,0.0,0.0,110.7,16.45,49.35,61.35,TikTok,,Completed,Credit Card,Leeds
+106,2026-02-17,68,12,2,21.9,43.8,,0.0,0.0,43.8,8.75,17.5,26.3,Instagram,,Completed,Apple Pay,Bristol
+107,2026-02-20,69,7,3,26.8,80.4,,0.0,0.0,80.4,10.75,32.25,48.15,Direct Website,,Completed,PayPal,Liverpool
+108,2026-02-23,70,2,2,32.75,65.5,FEB15,15.0,9.82,55.67,14.6,29.2,26.47,Email,2,Completed,Debit Card,Nottingham
+109,2026-02-01,71,9,3,22.9,68.7,FEB15,15.0,10.3,58.39,9.15,27.45,30.94,Email,2,Completed,Credit Card,Glasgow
+110,2026-02-04,72,4,2,19.6,39.2,,0.0,0.0,39.2,8.25,16.5,22.7,TikTok,,Completed,Apple Pay,London
+111,2026-02-07,73,11,3,12.8,38.4,,0.0,0.0,38.4,4.65,13.95,24.45,Instagram,,Completed,PayPal,Manchester
+112,2026-02-10,74,6,2,42.5,85.0,,0.0,0.0,85.0,19.8,39.6,45.4,Direct Website,,Completed,Debit Card,Birmingham
+113,2026-02-13,75,1,3,24.5,73.5,FEB15,15.0,11.03,62.48,10.35,31.05,31.43,Email,2,Completed,Credit Card,Leeds
+114,2026-02-16,76,8,2,48.3,96.6,FEB15,15.0,14.49,82.11,22.4,44.8,37.31,Email,2,Completed,Apple Pay,Bristol
+115,2026-02-19,77,3,3,28.4,85.2,,0.0,0.0,85.2,11.85,35.55,49.65,TikTok,,Completed,PayPal,Liverpool
+116,2026-02-22,78,10,2,34.6,69.2,,0.0,0.0,69.2,15.3,30.6,38.6,TikTok,,Completed,Debit Card,Nottingham
+117,2026-02-25,79,5,3,36.9,110.7,,0.0,0.0,110.7,16.45,49.35,61.35,Instagram,,Completed,Credit Card,Glasgow
+118,2026-02-03,80,12,2,21.9,43.8,FEB15,15.0,6.57,37.23,8.75,17.5,19.73,Email,2,Completed,Apple Pay,London
+119,2026-02-06,81,7,3,26.8,80.4,FEB15,15.0,12.06,68.34,10.75,32.25,36.09,Email,2,Completed,PayPal,Manchester
+120,2026-02-09,82,2,2,32.75,65.5,,0.0,0.0,65.5,14.6,29.2,36.3,TikTok,,Completed,Debit Card,Birmingham
+121,2026-02-12,83,9,3,22.9,68.7,,0.0,0.0,68.7,9.15,27.45,41.25,TikTok,,Completed,Credit Card,Leeds
+122,2026-02-15,84,4,2,19.6,39.2,,0.0,0.0,39.2,8.25,16.5,22.7,Instagram,,Completed,Apple Pay,Bristol
+123,2026-02-18,85,11,3,12.8,38.4,,0.0,0.0,38.4,4.65,13.95,24.45,Direct Website,,Completed,PayPal,Liverpool
+124,2026-02-21,86,6,2,42.5,85.0,FEB15,15.0,12.75,72.25,19.8,39.6,32.65,Email,2,Completed,Debit Card,Nottingham
+125,2026-02-24,87,1,3,24.5,73.5,FEB15,15.0,11.03,62.48,10.35,31.05,31.43,Email,2,Completed,Credit Card,Glasgow
+126,2026-02-02,88,8,2,48.3,96.6,,0.0,0.0,96.6,22.4,44.8,51.8,TikTok,,Completed,Apple Pay,London
+127,2026-02-05,89,3,3,28.4,85.2,,0.0,0.0,85.2,11.85,35.55,49.65,Instagram,,Completed,PayPal,Manchester
+128,2026-02-08,28,10,2,34.6,69.2,,0.0,0.0,69.2,15.3,30.6,38.6,Direct Website,,Completed,Debit Card,Bristol
+129,2026-02-11,35,5,3,36.9,110.7,FEB15,15.0,16.6,94.09,16.45,49.35,44.74,Email,2,Completed,Credit Card,Leeds
+130,2026-02-14,42,12,2,21.9,43.8,FEB15,15.0,6.57,37.23,8.75,17.5,19.73,Email,2,Completed,Apple Pay,Birmingham
+131,2026-02-17,49,7,3,26.8,80.4,,0.0,0.0,80.4,10.75,32.25,48.15,TikTok,,Completed,PayPal,Manchester
+132,2026-02-20,56,2,2,32.75,65.5,,0.0,0.0,65.5,14.6,29.2,36.3,TikTok,,Completed,Debit Card,London
+133,2026-02-23,63,9,3,22.9,68.7,,0.0,0.0,68.7,9.15,27.45,41.25,Instagram,,Completed,Credit Card,Glasgow
+134,2026-02-01,70,4,2,19.6,39.2,FEB15,15.0,5.88,33.32,8.25,16.5,16.82,Email,2,Completed,Apple Pay,Nottingham
+135,2026-02-04,77,11,3,12.8,38.4,FEB15,15.0,5.76,32.64,4.65,13.95,18.69,Email,2,Completed,PayPal,Liverpool
+136,2026-02-07,84,6,2,42.5,85.0,,0.0,0.0,85.0,19.8,39.6,45.4,TikTok,,Completed,Debit Card,Bristol
+137,2026-02-10,23,1,3,24.5,73.5,,0.0,0.0,73.5,10.35,31.05,42.45,TikTok,,Completed,Credit Card,Glasgow
+138,2026-02-13,30,8,2,48.3,96.6,,0.0,0.0,96.6,22.4,44.8,51.8,Instagram,,Completed,Apple Pay,Nottingham
+139,2026-02-16,37,3,3,28.4,85.2,,0.0,0.0,85.2,11.85,35.55,49.65,Direct Website,,Completed,PayPal,Liverpool
+140,2026-02-19,44,10,2,34.6,69.2,FEB15,15.0,10.38,58.82,15.3,30.6,28.22,Email,2,Completed,Debit Card,Bristol
+141,2026-02-22,51,5,3,36.9,110.7,FEB15,15.0,16.6,94.09,16.45,49.35,44.74,Email,2,Completed,Credit Card,Leeds
+142,2026-02-25,58,12,2,21.9,43.8,,0.0,0.0,43.8,8.75,17.5,26.3,TikTok,,Completed,Apple Pay,Birmingham
+143,2026-02-03,65,7,3,26.8,80.4,,0.0,0.0,80.4,10.75,32.25,48.15,Instagram,,Completed,PayPal,Manchester
+144,2026-02-06,72,2,2,32.75,65.5,,0.0,0.0,65.5,14.6,29.2,36.3,Direct Website,,Completed,Debit Card,London
+145,2026-02-09,79,9,3,22.9,68.7,FEB15,15.0,10.3,58.39,9.15,27.45,30.94,Email,2,Completed,Credit Card,Glasgow
+146,2026-02-12,86,4,2,19.6,39.2,FEB15,15.0,5.88,33.32,8.25,16.5,16.82,Email,2,Completed,Apple Pay,Nottingham
+147,2026-02-15,25,11,3,12.8,38.4,,0.0,0.0,38.4,4.65,13.95,24.45,TikTok,,Completed,PayPal,Manchester
+148,2026-02-18,32,6,2,42.5,85.0,,0.0,0.0,85.0,19.8,39.6,45.4,TikTok,,Completed,Debit Card,London
+149,2026-02-21,39,1,3,24.5,73.5,,0.0,0.0,73.5,10.35,31.05,42.45,Instagram,,Completed,Credit Card,Glasgow
+150,2026-02-24,46,8,2,48.3,96.6,,0.0,0.0,96.6,22.4,44.8,51.8,Direct Website,,Completed,Apple Pay,Nottingham
+151,2026-03-04,12,5,2,36.9,73.8,MAR20,20.0,14.76,59.04,16.45,32.9,26.14,Email,3,Completed,Debit Card,Bristol
+152,2026-03-07,13,12,3,21.9,65.7,MAR20,20.0,13.14,52.56,8.75,26.25,26.31,Email,3,Completed,Credit Card,Liverpool
+153,2026-03-10,14,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,TikTok,,Completed,Apple Pay,Nottingham
+154,2026-03-13,15,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,TikTok,,Completed,PayPal,Glasgow
+155,2026-03-16,16,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,Instagram,,Completed,Debit Card,London
+156,2026-03-19,17,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,Instagram,,Completed,Credit Card,Manchester
+157,2026-03-22,18,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,Direct Website,,Completed,Apple Pay,Birmingham
+158,2026-03-25,19,6,3,42.5,127.5,MAR20,20.0,25.5,102.0,19.8,59.4,42.6,Email,3,Completed,PayPal,Leeds
+159,2026-03-03,20,1,2,24.5,49.0,MAR20,20.0,9.8,39.2,10.35,20.7,18.5,Email,3,Completed,Debit Card,Bristol
+160,2026-03-06,21,8,3,48.3,144.9,MAR20,20.0,28.98,115.92,22.4,67.2,48.72,Email,3,Completed,Credit Card,Liverpool
+161,2026-03-09,22,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,TikTok,,Completed,Apple Pay,Nottingham
+162,2026-03-12,23,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,TikTok,,Completed,PayPal,Glasgow
+163,2026-03-15,24,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,Instagram,,Completed,Debit Card,London
+164,2026-03-18,25,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,Instagram,,Completed,Credit Card,Manchester
+165,2026-03-21,26,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,Direct Website,,Completed,Apple Pay,Birmingham
+166,2026-03-24,27,2,3,32.75,98.25,MAR20,20.0,19.65,78.6,14.6,43.8,34.8,Email,3,Completed,PayPal,Leeds
+167,2026-03-02,28,9,2,22.9,45.8,MAR20,20.0,9.16,36.64,9.15,18.3,18.34,Email,3,Completed,Debit Card,Bristol
+168,2026-03-05,29,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,TikTok,,Completed,Credit Card,Liverpool
+169,2026-03-08,30,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,TikTok,,Completed,Apple Pay,Nottingham
+170,2026-03-11,48,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,TikTok,,Completed,PayPal,London
+171,2026-03-14,49,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,Instagram,,Completed,Debit Card,Manchester
+172,2026-03-17,50,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,Direct Website,,Completed,Credit Card,Birmingham
+173,2026-03-20,51,3,2,28.4,56.8,MAR20,20.0,11.36,45.44,11.85,23.7,21.74,Email,3,Completed,Apple Pay,Leeds
+174,2026-03-23,52,10,3,34.6,103.8,MAR20,20.0,20.76,83.04,15.3,45.9,37.14,Email,3,Completed,PayPal,Bristol
+175,2026-03-01,53,5,2,36.9,73.8,MAR20,20.0,14.76,59.04,16.45,32.9,26.14,Email,3,Completed,Debit Card,Liverpool
+176,2026-03-04,54,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,TikTok,,Completed,Credit Card,Nottingham
+177,2026-03-07,55,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,TikTok,,Completed,Apple Pay,Glasgow
+178,2026-03-10,56,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,Instagram,,Completed,PayPal,London
+179,2026-03-13,57,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,Instagram,,Completed,Debit Card,Manchester
+180,2026-03-16,58,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,Direct Website,,Completed,Credit Card,Birmingham
+181,2026-03-19,59,11,2,12.8,25.6,MAR20,20.0,5.12,20.48,4.65,9.3,11.18,Email,3,Completed,Apple Pay,Leeds
+182,2026-03-22,60,6,3,42.5,127.5,MAR20,20.0,25.5,102.0,19.8,59.4,42.6,Email,3,Completed,PayPal,Bristol
+183,2026-03-25,61,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,TikTok,,Completed,Debit Card,Liverpool
+184,2026-03-03,62,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,TikTok,,Completed,Credit Card,Nottingham
+185,2026-03-06,63,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,TikTok,,Completed,Apple Pay,Glasgow
+186,2026-03-09,64,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,Instagram,,Completed,PayPal,London
+187,2026-03-12,65,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,Direct Website,,Completed,Debit Card,Manchester
+188,2026-03-15,66,12,3,21.9,65.7,MAR20,20.0,13.14,52.56,8.75,26.25,26.31,Email,3,Completed,Credit Card,Birmingham
+189,2026-03-18,67,7,2,26.8,53.6,MAR20,20.0,10.72,42.88,10.75,21.5,21.38,Email,3,Completed,Apple Pay,Leeds
+190,2026-03-21,68,2,3,32.75,98.25,MAR20,20.0,19.65,78.6,14.6,43.8,34.8,Email,3,Completed,PayPal,Bristol
+191,2026-03-24,69,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,TikTok,,Completed,Debit Card,Liverpool
+192,2026-03-02,70,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,TikTok,,Completed,Credit Card,Nottingham
+193,2026-03-05,90,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,Instagram,,Completed,Apple Pay,Birmingham
+194,2026-03-08,91,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,Instagram,,Completed,PayPal,Leeds
+195,2026-03-11,92,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,Direct Website,,Completed,Debit Card,Bristol
+196,2026-03-14,93,8,3,48.3,144.9,MAR20,20.0,28.98,115.92,22.4,67.2,48.72,Email,3,Completed,Credit Card,Liverpool
+197,2026-03-17,94,3,2,28.4,56.8,MAR20,20.0,11.36,45.44,11.85,23.7,21.74,Email,3,Completed,Apple Pay,Nottingham
+198,2026-03-20,95,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,TikTok,,Completed,PayPal,Glasgow
+199,2026-03-23,96,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,TikTok,,Completed,Debit Card,London
+200,2026-03-01,97,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,TikTok,,Completed,Credit Card,Manchester
+201,2026-03-04,98,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,Instagram,,Completed,Apple Pay,Birmingham
+202,2026-03-07,99,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,Direct Website,,Completed,PayPal,Leeds
+203,2026-03-10,100,9,2,22.9,45.8,MAR20,20.0,9.16,36.64,9.15,18.3,18.34,Email,3,Completed,Debit Card,Bristol
+204,2026-03-13,101,4,3,19.6,58.8,MAR20,20.0,11.76,47.04,8.25,24.75,22.29,Email,3,Completed,Credit Card,Liverpool
+205,2026-03-16,102,11,2,12.8,25.6,MAR20,20.0,5.12,20.48,4.65,9.3,11.18,Email,3,Completed,Apple Pay,Nottingham
+206,2026-03-19,103,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,TikTok,,Completed,PayPal,Glasgow
+207,2026-03-22,104,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,TikTok,,Completed,Debit Card,London
+208,2026-03-25,105,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,Instagram,,Completed,Credit Card,Manchester
+209,2026-03-03,106,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,Instagram,,Completed,Apple Pay,Birmingham
+210,2026-03-06,107,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,Direct Website,,Completed,PayPal,Leeds
+211,2026-03-09,108,5,2,36.9,73.8,MAR20,20.0,14.76,59.04,16.45,32.9,26.14,Email,3,Completed,Debit Card,Bristol
+212,2026-03-12,109,12,3,21.9,65.7,MAR20,20.0,13.14,52.56,8.75,26.25,26.31,Email,3,Completed,Credit Card,Liverpool
+213,2026-03-15,110,7,2,26.8,53.6,MAR20,20.0,10.72,42.88,10.75,21.5,21.38,Email,3,Completed,Apple Pay,Nottingham
+214,2026-03-18,111,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,TikTok,,Completed,PayPal,Glasgow
+215,2026-03-21,112,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,TikTok,,Completed,Debit Card,London
+216,2026-03-24,113,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,Instagram,,Completed,Credit Card,Manchester
+217,2026-03-02,114,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,Direct Website,,Completed,Apple Pay,Birmingham
+218,2026-03-05,115,6,3,42.5,127.5,MAR20,20.0,25.5,102.0,19.8,59.4,42.6,Email,3,Completed,PayPal,Leeds
+219,2026-03-08,116,1,2,24.5,49.0,MAR20,20.0,9.8,39.2,10.35,20.7,18.5,Email,3,Completed,Debit Card,Bristol
+220,2026-03-11,117,8,3,48.3,144.9,MAR20,20.0,28.98,115.92,22.4,67.2,48.72,Email,3,Completed,Credit Card,Liverpool
+221,2026-03-14,118,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,TikTok,,Completed,Apple Pay,Nottingham
+222,2026-03-17,119,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,TikTok,,Completed,PayPal,Glasgow
+223,2026-03-20,120,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,Instagram,,Completed,Debit Card,London
+224,2026-03-23,121,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,Instagram,,Completed,Credit Card,Manchester
+225,2026-03-01,122,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,Direct Website,,Completed,Apple Pay,Birmingham
+226,2026-03-04,123,2,3,32.75,98.25,MAR20,20.0,19.65,78.6,14.6,43.8,34.8,Email,3,Completed,PayPal,Leeds
+227,2026-03-07,124,9,2,22.9,45.8,MAR20,20.0,9.16,36.64,9.15,18.3,18.34,Email,3,Completed,Debit Card,Bristol
+228,2026-03-10,125,4,3,19.6,58.8,MAR20,20.0,11.76,47.04,8.25,24.75,22.29,Email,3,Completed,Credit Card,Liverpool
+229,2026-03-13,126,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,TikTok,,Completed,Apple Pay,Nottingham
+230,2026-03-16,127,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,TikTok,,Completed,PayPal,Glasgow
+231,2026-03-19,128,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,Instagram,,Completed,Debit Card,London
+232,2026-03-22,129,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,Direct Website,,Completed,Credit Card,Manchester
+233,2026-03-25,130,3,2,28.4,56.8,MAR20,20.0,11.36,45.44,11.85,23.7,21.74,Email,3,Completed,Apple Pay,Birmingham
+234,2026-03-03,131,10,3,34.6,103.8,MAR20,20.0,20.76,83.04,15.3,45.9,37.14,Email,3,Completed,PayPal,Leeds
+235,2026-03-06,132,5,2,36.9,73.8,MAR20,20.0,14.76,59.04,16.45,32.9,26.14,Email,3,Completed,Debit Card,Bristol
+236,2026-03-09,133,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,TikTok,,Completed,Credit Card,Liverpool
+237,2026-03-12,134,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,TikTok,,Completed,Apple Pay,Nottingham
+238,2026-03-15,135,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,Instagram,,Completed,PayPal,Glasgow
+239,2026-03-18,136,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,Instagram,,Completed,Debit Card,London
+240,2026-03-21,137,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,Direct Website,,Completed,Credit Card,Manchester
+241,2026-03-24,138,11,2,12.8,25.6,MAR20,20.0,5.12,20.48,4.65,9.3,11.18,Email,3,Completed,Apple Pay,Birmingham
+242,2026-03-02,18,6,3,42.5,127.5,MAR20,20.0,25.5,102.0,19.8,59.4,42.6,Email,3,Completed,PayPal,Birmingham
+243,2026-03-05,25,1,2,24.5,49.0,MAR20,20.0,9.8,39.2,10.35,20.7,18.5,Email,3,Completed,Debit Card,Manchester
+244,2026-03-08,49,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,TikTok,,Completed,Credit Card,Manchester
+245,2026-03-11,56,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,TikTok,,Completed,Apple Pay,London
+246,2026-03-14,63,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,Instagram,,Completed,PayPal,Glasgow
+247,2026-03-17,70,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,Direct Website,,Completed,Debit Card,Nottingham
+248,2026-03-20,96,12,3,21.9,65.7,MAR20,20.0,13.14,52.56,8.75,26.25,26.31,Email,3,Completed,Credit Card,London
+249,2026-03-23,103,7,2,26.8,53.6,MAR20,20.0,10.72,42.88,10.75,21.5,21.38,Email,3,Completed,Apple Pay,Glasgow
+250,2026-03-01,110,2,3,32.75,98.25,MAR20,20.0,19.65,78.6,14.6,43.8,34.8,Email,3,Completed,PayPal,Nottingham
+251,2026-03-04,117,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,TikTok,,Completed,Debit Card,Liverpool
+252,2026-03-07,124,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,TikTok,,Completed,Credit Card,Bristol
+253,2026-03-10,131,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,Instagram,,Completed,Apple Pay,Leeds
+254,2026-03-13,138,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,Instagram,,Completed,PayPal,Birmingham
+255,2026-03-16,18,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,Direct Website,,Completed,Debit Card,Birmingham
+256,2026-03-19,25,8,3,48.3,144.9,MAR20,20.0,28.98,115.92,22.4,67.2,48.72,Email,3,Completed,Credit Card,Manchester
+257,2026-03-22,49,3,2,28.4,56.8,MAR20,20.0,11.36,45.44,11.85,23.7,21.74,Email,3,Completed,Apple Pay,Manchester
+258,2026-03-25,56,10,3,34.6,103.8,MAR20,20.0,20.76,83.04,15.3,45.9,37.14,Email,3,Completed,PayPal,London
+259,2026-03-03,63,5,2,36.9,73.8,,0.0,0.0,73.8,16.45,32.9,40.9,TikTok,,Completed,Debit Card,Glasgow
+260,2026-03-06,70,12,3,21.9,65.7,,0.0,0.0,65.7,8.75,26.25,39.45,TikTok,,Completed,Credit Card,Nottingham
+261,2026-03-09,96,7,2,26.8,53.6,,0.0,0.0,53.6,10.75,21.5,32.1,Instagram,,Completed,Apple Pay,London
+262,2026-03-12,103,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,Direct Website,,Completed,PayPal,Glasgow
+263,2026-03-15,110,9,2,22.9,45.8,MAR20,20.0,9.16,36.64,9.15,18.3,18.34,Email,3,Completed,Debit Card,Nottingham
+264,2026-03-18,117,4,3,19.6,58.8,MAR20,20.0,11.76,47.04,8.25,24.75,22.29,Email,3,Completed,Credit Card,Liverpool
+265,2026-03-21,124,11,2,12.8,25.6,MAR20,20.0,5.12,20.48,4.65,9.3,11.18,Email,3,Completed,Apple Pay,Bristol
+266,2026-03-24,131,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,TikTok,,Completed,PayPal,Leeds
+267,2026-03-02,138,1,2,24.5,49.0,,0.0,0.0,49.0,10.35,20.7,28.3,TikTok,,Completed,Debit Card,Birmingham
+268,2026-03-05,18,8,3,48.3,144.9,,0.0,0.0,144.9,22.4,67.2,77.7,Instagram,,Completed,Credit Card,Birmingham
+269,2026-03-08,25,3,2,28.4,56.8,,0.0,0.0,56.8,11.85,23.7,33.1,Instagram,,Completed,Apple Pay,Manchester
+270,2026-03-11,49,10,3,34.6,103.8,,0.0,0.0,103.8,15.3,45.9,57.9,Direct Website,,Completed,PayPal,Manchester
+271,2026-03-14,56,5,2,36.9,73.8,MAR20,20.0,14.76,59.04,16.45,32.9,26.14,Email,3,Completed,Debit Card,London
+272,2026-03-17,63,12,3,21.9,65.7,MAR20,20.0,13.14,52.56,8.75,26.25,26.31,Email,3,Completed,Credit Card,Glasgow
+273,2026-03-20,70,7,2,26.8,53.6,MAR20,20.0,10.72,42.88,10.75,21.5,21.38,Email,3,Completed,Apple Pay,Nottingham
+274,2026-03-23,96,2,3,32.75,98.25,,0.0,0.0,98.25,14.6,43.8,54.45,TikTok,,Completed,PayPal,London
+275,2026-03-01,103,9,2,22.9,45.8,,0.0,0.0,45.8,9.15,18.3,27.5,TikTok,,Completed,Debit Card,Glasgow
+276,2026-03-04,110,4,3,19.6,58.8,,0.0,0.0,58.8,8.25,24.75,34.05,Instagram,,Completed,Credit Card,Nottingham
+277,2026-03-07,117,11,2,12.8,25.6,,0.0,0.0,25.6,4.65,9.3,16.3,Instagram,,Completed,Apple Pay,Liverpool
+278,2026-03-10,124,6,3,42.5,127.5,,0.0,0.0,127.5,19.8,59.4,68.1,Direct Website,,Completed,PayPal,Bristol

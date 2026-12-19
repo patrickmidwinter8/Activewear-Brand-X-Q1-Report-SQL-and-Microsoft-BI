@@ -1,0 +1,16 @@
+Return_ID,Order_ID,Return_Date,Return_Reason,Refund_Amount,Return_Status
+1,8,2026-01-28,Changed mind,59.13,Refunded
+2,25,2026-01-04,Product not as expected,23.04,Refunded
+3,43,2026-01-08,Faulty item,73.8,Refunded
+4,71,2026-02-15,Size issue,68.34,Refunded
+5,90,2026-02-22,Changed mind,96.6,Refunded
+6,111,2026-02-10,Product not as expected,38.4,Refunded
+7,132,2026-02-23,Faulty item,65.5,Refunded
+8,144,2026-02-09,Size issue,65.5,Refunded
+9,165,2026-03-24,Changed mind,53.6,Refunded
+10,184,2026-03-06,Product not as expected,144.9,Refunded
+11,205,2026-03-19,Faulty item,20.48,Refunded
+12,226,2026-03-07,Size issue,78.6,Refunded
+13,247,2026-03-20,Changed mind,73.8,Refunded
+14,262,2026-03-15,Product not as expected,98.25,Refunded
+15,274,2026-03-26,Faulty item,98.25,Refunded

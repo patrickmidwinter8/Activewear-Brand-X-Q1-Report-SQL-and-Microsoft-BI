@@ -1,0 +1,139 @@
+Customer_ID,Customer_Name,Customer_Type,Age_Group,Location,Signup_Source,First_Purchase_Date,Marketing_Consent
+1,Customer 001,Returning,25-34,Manchester,Email,2025-12-03,Yes
+2,Customer 002,Returning,35-44,Birmingham,Email,2025-12-05,Yes
+3,Customer 003,Returning,45+,Leeds,Email,2025-12-07,Yes
+4,Customer 004,Returning,18-24,Bristol,Email,2025-12-09,Yes
+5,Customer 005,Returning,25-34,Liverpool,Email,2025-12-11,No
+6,Customer 006,Returning,35-44,Nottingham,Email,2025-12-13,Yes
+7,Customer 007,Returning,45+,Glasgow,Email,2025-12-15,Yes
+8,Customer 008,Returning,18-24,London,Email,2025-12-17,Yes
+9,Customer 009,Returning,25-34,Manchester,Email,2025-12-19,Yes
+10,Customer 010,Returning,35-44,Birmingham,Email,2025-12-21,No
+11,Customer 011,Returning,45+,Leeds,Email,2025-12-23,Yes
+12,Customer 012,New,18-24,Bristol,Email,2026-01-01,Yes
+13,Customer 013,New,25-34,Liverpool,Email,2026-01-08,Yes
+14,Customer 014,New,35-44,Nottingham,Email,2026-01-15,Yes
+15,Customer 015,New,45+,Glasgow,Email,2026-01-22,No
+16,Customer 016,New,18-24,London,Email,2026-01-01,Yes
+17,Customer 017,New,25-34,Manchester,Email,2026-01-08,Yes
+18,Customer 018,New,35-44,Birmingham,Email,2026-01-15,Yes
+19,Customer 019,New,45+,Leeds,Email,2026-01-22,Yes
+20,Customer 020,New,18-24,Bristol,Email,2026-01-01,No
+21,Customer 021,New,25-34,Liverpool,Email,2026-01-08,Yes
+22,Customer 022,New,35-44,Nottingham,Email,2026-01-15,Yes
+23,Customer 023,New,45+,Glasgow,Email,2026-01-22,Yes
+24,Customer 024,New,18-24,London,Email,2026-01-01,Yes
+25,Customer 025,New,25-34,Manchester,Email,2026-01-08,No
+26,Customer 026,New,35-44,Birmingham,Email,2026-01-15,Yes
+27,Customer 027,New,45+,Leeds,Email,2026-01-22,Yes
+28,Customer 028,New,18-24,Bristol,Email,2026-01-01,Yes
+29,Customer 029,New,25-34,Liverpool,Email,2026-01-08,Yes
+30,Customer 030,New,35-44,Nottingham,Email,2026-01-15,No
+31,Customer 031,New,45+,Glasgow,Email,2026-01-22,Yes
+32,Customer 032,New,18-24,London,Email,2026-01-01,Yes
+33,Customer 033,New,25-34,Manchester,Email,2026-01-08,Yes
+34,Customer 034,New,35-44,Birmingham,Email,2026-01-15,Yes
+35,Customer 035,New,45+,Leeds,Email,2026-01-22,No
+36,Customer 036,New,18-24,Bristol,Email,2026-01-01,Yes
+37,Customer 037,New,25-34,Liverpool,Email,2026-01-08,Yes
+38,Customer 038,New,35-44,Nottingham,Email,2026-01-15,Yes
+39,Customer 039,New,45+,Glasgow,Email,2026-01-22,Yes
+40,Customer 040,New,18-24,London,Email,2026-01-01,No
+41,Customer 041,New,25-34,Manchester,Email,2026-01-08,Yes
+42,Customer 042,New,35-44,Birmingham,Email,2026-01-15,Yes
+43,Customer 043,New,45+,Leeds,Email,2026-01-22,Yes
+44,Customer 044,New,18-24,Bristol,Email,2026-01-01,Yes
+45,Customer 045,New,25-34,Liverpool,Email,2026-01-08,No
+46,Customer 046,New,35-44,Nottingham,Email,2026-01-15,Yes
+47,Customer 047,New,45+,Glasgow,Email,2026-01-22,Yes
+48,Customer 048,New,18-24,London,Email,2026-02-12,Yes
+49,Customer 049,New,25-34,Manchester,Email,2026-02-19,Yes
+50,Customer 050,New,35-44,Birmingham,Email,2026-02-01,No
+51,Customer 051,New,45+,Leeds,Email,2026-02-08,Yes
+52,Customer 052,New,18-24,Bristol,TikTok,2026-02-15,Yes
+53,Customer 053,New,25-34,Liverpool,TikTok,2026-02-22,Yes
+54,Customer 054,New,35-44,Nottingham,TikTok,2026-02-04,Yes
+55,Customer 055,New,45+,Glasgow,TikTok,2026-02-11,No
+56,Customer 056,New,18-24,London,TikTok,2026-02-18,Yes
+57,Customer 057,New,25-34,Manchester,TikTok,2026-02-25,Yes
+58,Customer 058,New,35-44,Birmingham,TikTok,2026-02-07,Yes
+59,Customer 059,New,45+,Leeds,TikTok,2026-02-14,Yes
+60,Customer 060,New,18-24,Bristol,TikTok,2026-02-21,No
+61,Customer 061,New,25-34,Liverpool,TikTok,2026-02-03,Yes
+62,Customer 062,New,35-44,Nottingham,TikTok,2026-02-10,Yes
+63,Customer 063,New,45+,Glasgow,TikTok,2026-02-17,Yes
+64,Customer 064,New,18-24,London,TikTok,2026-02-24,Yes
+65,Customer 065,New,25-34,Manchester,TikTok,2026-02-06,No
+66,Customer 066,New,35-44,Birmingham,TikTok,2026-02-13,Yes
+67,Customer 067,New,45+,Leeds,TikTok,2026-02-20,Yes
+68,Customer 068,New,18-24,Bristol,TikTok,2026-02-02,Yes
+69,Customer 069,New,25-34,Liverpool,TikTok,2026-02-09,Yes
+70,Customer 070,New,35-44,Nottingham,TikTok,2026-02-16,No
+71,Customer 071,New,45+,Glasgow,TikTok,2026-02-23,Yes
+72,Customer 072,New,18-24,London,TikTok,2026-02-05,Yes
+73,Customer 073,New,25-34,Manchester,TikTok,2026-02-12,Yes
+74,Customer 074,New,35-44,Birmingham,TikTok,2026-02-19,Yes
+75,Customer 075,New,45+,Leeds,TikTok,2026-02-01,No
+76,Customer 076,New,18-24,Bristol,TikTok,2026-02-08,Yes
+77,Customer 077,New,25-34,Liverpool,TikTok,2026-02-15,Yes
+78,Customer 078,New,35-44,Nottingham,TikTok,2026-02-22,Yes
+79,Customer 079,New,45+,Glasgow,TikTok,2026-02-04,Yes
+80,Customer 080,New,18-24,London,TikTok,2026-02-11,No
+81,Customer 081,New,25-34,Manchester,TikTok,2026-02-18,Yes
+82,Customer 082,New,35-44,Birmingham,TikTok,2026-02-25,Yes
+83,Customer 083,New,45+,Leeds,TikTok,2026-02-07,Yes
+84,Customer 084,New,18-24,Bristol,TikTok,2026-02-14,Yes
+85,Customer 085,New,25-34,Liverpool,TikTok,2026-02-21,No
+86,Customer 086,New,35-44,Nottingham,TikTok,2026-02-03,Yes
+87,Customer 087,New,45+,Glasgow,TikTok,2026-02-10,Yes
+88,Customer 088,New,18-24,London,TikTok,2026-02-17,Yes
+89,Customer 089,New,25-34,Manchester,TikTok,2026-02-24,Yes
+90,Customer 090,New,35-44,Birmingham,TikTok,2026-03-15,No
+91,Customer 091,New,45+,Leeds,TikTok,2026-03-22,Yes
+92,Customer 092,New,18-24,Bristol,Instagram,2026-03-01,Yes
+93,Customer 093,New,25-34,Liverpool,Instagram,2026-03-08,Yes
+94,Customer 094,New,35-44,Nottingham,Instagram,2026-03-15,Yes
+95,Customer 095,New,45+,Glasgow,Instagram,2026-03-22,No
+96,Customer 096,New,18-24,London,Instagram,2026-03-01,Yes
+97,Customer 097,New,25-34,Manchester,Instagram,2026-03-08,Yes
+98,Customer 098,New,35-44,Birmingham,Instagram,2026-03-15,Yes
+99,Customer 099,New,45+,Leeds,Instagram,2026-03-22,Yes
+100,Customer 100,New,18-24,Bristol,Instagram,2026-03-01,No
+101,Customer 101,New,25-34,Liverpool,Instagram,2026-03-08,Yes
+102,Customer 102,New,35-44,Nottingham,Instagram,2026-03-15,Yes
+103,Customer 103,New,45+,Glasgow,Instagram,2026-03-22,Yes
+104,Customer 104,New,18-24,London,Instagram,2026-03-01,Yes
+105,Customer 105,New,25-34,Manchester,Instagram,2026-03-08,No
+106,Customer 106,New,35-44,Birmingham,Instagram,2026-03-15,Yes
+107,Customer 107,New,45+,Leeds,Instagram,2026-03-22,Yes
+108,Customer 108,New,18-24,Bristol,Instagram,2026-03-01,Yes
+109,Customer 109,New,25-34,Liverpool,Instagram,2026-03-08,Yes
+110,Customer 110,New,35-44,Nottingham,Instagram,2026-03-15,No
+111,Customer 111,New,45+,Glasgow,Instagram,2026-03-22,Yes
+112,Customer 112,New,18-24,London,Instagram,2026-03-01,Yes
+113,Customer 113,New,25-34,Manchester,Instagram,2026-03-08,Yes
+114,Customer 114,New,35-44,Birmingham,Instagram,2026-03-15,Yes
+115,Customer 115,New,45+,Leeds,Instagram,2026-03-22,No
+116,Customer 116,New,18-24,Bristol,Instagram,2026-03-01,Yes
+117,Customer 117,New,25-34,Liverpool,Instagram,2026-03-08,Yes
+118,Customer 118,New,35-44,Nottingham,Instagram,2026-03-15,Yes
+119,Customer 119,New,45+,Glasgow,Instagram,2026-03-22,Yes
+120,Customer 120,New,18-24,London,Instagram,2026-03-01,No
+121,Customer 121,New,25-34,Manchester,Direct Website,2026-03-08,Yes
+122,Customer 122,New,35-44,Birmingham,Direct Website,2026-03-15,Yes
+123,Customer 123,New,45+,Leeds,Direct Website,2026-03-22,Yes
+124,Customer 124,New,18-24,Bristol,Direct Website,2026-03-01,Yes
+125,Customer 125,New,25-34,Liverpool,Direct Website,2026-03-08,No
+126,Customer 126,New,35-44,Nottingham,Direct Website,2026-03-15,Yes
+127,Customer 127,New,45+,Glasgow,Direct Website,2026-03-22,Yes
+128,Customer 128,New,18-24,London,Direct Website,2026-03-01,Yes
+129,Customer 129,New,25-34,Manchester,Direct Website,2026-03-08,Yes
+130,Customer 130,New,35-44,Birmingham,Direct Website,2026-03-15,No
+131,Customer 131,New,45+,Leeds,Direct Website,2026-03-22,Yes
+132,Customer 132,New,18-24,Bristol,Direct Website,2026-03-01,Yes
+133,Customer 133,New,25-34,Liverpool,Direct Website,2026-03-08,Yes
+134,Customer 134,New,35-44,Nottingham,Direct Website,2026-03-15,Yes
+135,Customer 135,New,45+,Glasgow,Direct Website,2026-03-22,No
+136,Customer 136,New,18-24,London,Direct Website,2026-03-01,Yes
+137,Customer 137,New,25-34,Manchester,Direct Website,2026-03-08,Yes
+138,Customer 138,New,35-44,Birmingham,Direct Website,2026-03-15,Yes

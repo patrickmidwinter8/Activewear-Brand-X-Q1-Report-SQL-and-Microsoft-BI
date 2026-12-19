@@ -1,0 +1,4 @@
+Campaign_ID,Campaign_Name,Campaign_Date,Target_Audience,Campaign_Type,Discount_Code,Discount_Percentage,Emails_Sent,Emails_Delivered,Opens,Clicks,Unsubscribes
+1,New Year Activewear Offer,2026-01-08,New and Returning Customers,Email Special Offer,JAN10,10.0,2847,2791,1284,347,12
+2,Valentines Activewear Offer,2026-02-08,New and Returning Customers,Email Special Offer,FEB15,15.0,3126,3068,1476,419,15
+3,Spring Activewear Offer,2026-03-12,New and Returning Customers,Email Special Offer,MAR20,20.0,3694,3621,1829,536,17
